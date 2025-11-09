@@ -1,0 +1,4 @@
+next_word_lstm*.keras
+tokenizer.pkl
+hamlet.txt
+
